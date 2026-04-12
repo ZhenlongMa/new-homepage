@@ -1,8 +1,8 @@
 baseURL = 'https://example.org/'
-languageCode = 'en-us'
+languageCode = 'zh-cn'
 title = "John's Blog"
 theme = 'toha'
-defaultContentLanguage = 'en'
+defaultContentLanguage = 'cn'
 enableEmoji = true
 
 [markup]
