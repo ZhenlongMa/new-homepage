@@ -1,0 +1,25 @@
+/* Show author summary as static text instead of the typed carousel. */
+// .home {
+//   .typing-carousel {
+//     display: none;
+//   }
+
+//   #typing-carousel-data {
+//     display: inline-flex !important;
+//     flex-direction: column;
+//     gap: 0.35rem;
+//     list-style: none;
+//     padding: 0;
+//     margin: 0 auto;
+//     font-size: 14pt;
+//     color: get-light-color('text-over-accent-color');
+//   }
+// }
+
+// html[data-theme='dark'] {
+//   .home {
+//     #typing-carousel-data {
+//       color: get-dark-color('text-over-accent-color');
+//     }
+//   }
+// }
