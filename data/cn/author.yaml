@@ -1,15 +1,15 @@
 # some information about you
 name: "马振龙"
-nickname: "Adrian"
+nickname: "马振龙"
 # greeting message before your name. it will default to "Hi! I am" if not provided
 greeting: "Hi, 我是"
-image: "images/author/zhenlong.png"
+image: "images/author/zhenlong.jpg"
 # give your some contact information. they will be used in the footer
 contactInfo:
   email: "mazhenlong321 AT foxmail.com"
   # phone: "+0123456789"
-  github: https://github.com/ZhenlongMa
-  linkedin: https://www.linkedin.com/in/zhenlong-ma-7b8343159/
+  github: ZhenlongMa
+  linkedin: zhenlong-ma-7b8343159
   # researchgate: john-doe
 
 # some summary about what you do
