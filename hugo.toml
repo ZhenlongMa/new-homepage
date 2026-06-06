@@ -44,9 +44,9 @@ enableEmoji = true
   gitBranch = 'main'
 
   [params.logo]
-    main = '/images/site/main-logo.png'
-    inverted = '/images/site/inverted-logo.png'
-    favicon = '/images/site/favicon.png'
+    main = '/images/site/hatman.jpg'
+    inverted = '/images/site/hatman.jpg'
+    favicon = '/images/site/hatman.jpg'
 
   [params.topNavbar]
     maxVisibleSections = 5
