@@ -6,9 +6,10 @@ menu:
   sidebar:
     name: Shortcodes Sample
     identifier: shortcodes
-    weight: 40
+    # weight: 40
 hero: boat.jpg
 mermaid: true
+draft: true
 ---
 
 This is a sample post intended to test the followings:

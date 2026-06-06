@@ -65,19 +65,19 @@ enableEmoji = true
     [params.features.blog]
       enable = true
       showAuthor = true
-      [params.features.blog.shareButtons]
-        facebook = true
-        twitter = true
-        linkedin = true
-        reddit = true
-        whatsapp = true
-        email = true
+    #   [params.features.blog.shareButtons]
+    #     facebook = false
+    #     twitter = false
+        # linkedin = true
+        # reddit = true
+        # whatsapp = true
+        # email = true
 
     [params.features.notes]
       enable = true
 
     [params.features.comment]
-      enable = false
+      enable = true
 
     [params.features.analytics]
       enable = false
