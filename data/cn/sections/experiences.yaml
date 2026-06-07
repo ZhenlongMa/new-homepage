@@ -21,7 +21,7 @@ experiences:
     # company overview
     # overview: Example Co. is a widely recognized company for cloud-native development. It builds tools for Kubernetes.
   positions:
-  - designation: 特别研究助理（博士后）
+  - designation: 特别研究助理
     start: 2025.07
     # don't provide end date if you are currently working there. It will be replaced by "Present"
     end: 2026.05
