@@ -1,1 +1,4 @@
 public/
+check_public_tmp/
+tmp/
+resources/_gen/

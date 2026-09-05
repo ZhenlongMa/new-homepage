@@ -88,25 +88,44 @@ degrees:
     scale: GPA
     achieved: 3.59
     outOf: 4
-  extracurricularActivities: #(optional)
+  # extracurricularActivities: #(optional)
   # - In vitae facilisis est, eget porta sem.
   # - Vestibulum consectetur lorem justo, at laoreet lorem feugiat et.
   # - Duis sed massa feugiat, ornare justo et, aliquam est.
   # - Pellentesque ut fringilla magna.
+  # takenCourses: #(optional)
+  #   # if true, the courses will be rendered as a table otherwise it will render as a list and the grades will be hidden.
+  #   showGrades: false
+  #   collapseAfter: 3
+  #   courses:
+  #   - name: Data Structures and Algorithm
+  #     achieved: 3.75
+  #     outOf: 4
+  #   - name: Network Security
+  #     achieved: 3.80
+  #     outOf: 4
+  #   - name: Operating System
+  #     achieved: 3.5
+  #     outOf: 4
+  #   - name: Artificial Intelligent
+  #     achieved: 3.75
+  #     outOf: 4
   customSections: #(optional)
     - name: 所获荣誉
       content: 优秀学生二等奖学金、永平奖学金、“信电骄傲”荣誉称号
-- name: 计算机系统结构 | 工学博士
+- name: 计算机系统结构 | 工学博士 | 导师：孙凝晖 院士
   icon: fa-graduation-cap
   timeframe: 2019.09 - 2025.06
   institution:
     name: 中国科学院大学 | 中国科学院计算技术研究所
     logo: /images/sections/education/cas.png
   publications: #(optional)
-  - title: Palos Fair and Flexible Flow Scheduling on RNIC.
+  - title: Palos Fair and Flexible Flow Scheduling on RNIC (IEEE HPCC 2024).
     url: "https://ieeexplore.ieee.org/document/11083207"
-  - title: Toward Scalable RDMA Through Resource Prefetching.
+  - title: Toward Scalable RDMA Through Resource Prefetching (IEEE CAL).
     url: "https://ieeexplore.ieee.org/document/10854661"
   customSections: #(optional)
     - name: 研究方向
       content: RDMA；网络接口架构；高性能网络；高性能计算机体系结构
+    - name: 所获荣誉
+      content: 2024年华罗庚奖学金、2021年中国科学院三好学生

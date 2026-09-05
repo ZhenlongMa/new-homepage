@@ -39,12 +39,12 @@ skills:
 
 - name: 软件编程语言
   logo: /images/sections/skills/c++.png
-  summary: "熟练掌握C/C++/Python语言编程"
+  summary: "熟练掌握C/C++/Python语言编程。"
   categories: ["basic", "language"]
 
-- name: verbs编程
+- name: RDMA verbs编程
   logo: /images/sections/skills/c++.png
-  summary: "熟悉RDMA verbs编程"
+  summary: "熟悉RDMA协议原理以及verbs编程。"
   categories: ["basic", "language"]
 
 # - name: Kubernetes
