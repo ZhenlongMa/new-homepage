@@ -40,9 +40,9 @@ socialLinks:
   icon: "fab fa-twitter"
   url: "https://x.com/ZhenlongMa"
 
-- name: Zhihu
-  icon: "fab fa-zhihu"
-  url: "https://www.zhihu.com/people/zhenlong-ma"
+# - name: Zhihu
+#   icon: "fab fa-zhihu"
+#   url: "https://www.zhihu.com/people/zhenlong-ma"
 
 # - name: Mastadon
 #   icon: "fab fa-mastodon"
