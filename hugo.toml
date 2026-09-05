@@ -2,7 +2,7 @@ baseURL = 'https://example.org/'
 languageCode = 'zh-cn'
 title = "马振龙的个人主页"
 theme = 'toha'
-defaultContentLanguage = 'cn'
+defaultContentLanguage = 'en'
 enableEmoji = true
 
 [languages.cn]
