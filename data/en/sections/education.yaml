@@ -84,10 +84,10 @@ degrees:
     logo: /images/sections/education/zju.png
     # Can optionally show a different logo for dark theme
     # darkLogo: /images/sections/education/science_college.png
-  grade: #(optional)
-    scale: GPA
-    achieved: 3.59
-    outOf: 4
+  # grade: #(optional)
+  #   scale: GPA
+  #   achieved: 3.59
+  #   outOf: 4
   # extracurricularActivities: #(optional)
   # - In vitae facilisis est, eget porta sem.
   # - Vestibulum consectetur lorem justo, at laoreet lorem feugiat et.
@@ -119,11 +119,11 @@ degrees:
   institution:
     name: University of Chinese Academy of Sciences | Institute of Computing Technology, Chinese Academy of Sciences
     logo: /images/sections/education/cas.png
-  publications: #(optional)
-  - title: Palos Fair and Flexible Flow Scheduling on RNIC (IEEE HPCC 2024).
-    url: "https://ieeexplore.ieee.org/document/11083207"
-  - title: Toward Scalable RDMA Through Resource Prefetching (IEEE CAL).
-    url: "https://ieeexplore.ieee.org/document/10854661"
+  # publications: #(optional)
+  # - title: Palos Fair and Flexible Flow Scheduling on RNIC (IEEE HPCC 2024).
+  #   url: "https://ieeexplore.ieee.org/document/11083207"
+  # - title: Toward Scalable RDMA Through Resource Prefetching (IEEE CAL).
+  #   url: "https://ieeexplore.ieee.org/document/10854661"
   customSections: #(optional)
     - name: Research Interests
       content: RDMA; Network Interface Architecture; High-Performance Networking; High-Performance Computer Architecture
