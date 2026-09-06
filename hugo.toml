@@ -2,7 +2,7 @@ baseURL = 'https://mazhenlong.netlify.app/'
 languageCode = 'zh-cn'
 title = "马振龙的个人主页"
 theme = 'toha'
-defaultContentLanguage = 'en'
+defaultContentLanguage = 'cn'
 enableEmoji = true
 
 [languages.cn]
