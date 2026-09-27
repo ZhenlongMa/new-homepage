@@ -8,14 +8,13 @@ image: "images/author/zhenlong.jpg"
 contactInfo:
   email: "mazhenlong321 AT foxmail.com"
   # phone: "+0123456789"
-  github: ZhenlongMa
-  linkedin: zhenlong-ma-7b8343159
+  # github: ZhenlongMa
+  # linkedin: zhenlong-ma-7b8343159
   # researchgate: john-doe
 
 # some summary about what you do
 summary:
-  - I am a Developer
-  - I am a Devops
-  - I love servers
-  - I work on open-source projects
-  - I love to work with some fun projects
+  - Ph.D. from the Institute of Computing Technology, Chinese Academy of Sciences.
+  - Years of experience in high-performance network and computer architecture.
+  - One of main developers of Jingzhao, an open-source high-performance NIC project.
+  - Skilled in network protocols, NIC architecture, communication libraries and hardware verification.

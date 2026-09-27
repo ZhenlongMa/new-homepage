@@ -2,7 +2,7 @@
 section:
   name: 技能
   id: skills
-  enable: true
+  enable: false
   weight: 2
   showOnNavbar: true
   filter: true
@@ -26,26 +26,29 @@ section:
 # Give a summary of you each skill in the summary section.
 skills:
 
-- name: Linux
-  logo: /images/sections/skills/linux.png
-  summary: "大部分工作采用Linux作为工作系统，熟练掌握命令行操作，熟悉shell脚本编程。"
-  categories: ["others"]
+# - name: Linux
+#   logo: /images/sections/skills/linux.png
+#   summary: "大部分工作采用Linux作为工作系统，熟练掌握命令行操作，熟悉shell脚本编程。"
+#   categories: ["others"]
 
-- name: Git
-  logo: /images/sections/skills/git.png
-  summary: "有丰富的基于Git和GitHub开发项目的经验。"
-  categories: ["basic"]
-  url: "https://git-scm.com/"
+# - name: Git
+#   logo: /images/sections/skills/git.png
+#   summary: "有丰富的基于Git和GitHub开发项目的经验。"
+#   categories: ["basic"]
+#   url: "https://git-scm.com/"
 
 - name: 软件编程语言
-  logo: /images/sections/skills/c++.png
-  summary: "熟练掌握C/C++/Python语言编程"
+  # logo: /images/sections/skills/c++.png
+  summary: "熟练掌握C/C++/Python语言编程。"
   categories: ["basic", "language"]
 
-- name: verbs编程
-  logo: /images/sections/skills/c++.png
-  summary: "熟悉RDMA verbs编程"
+- name: RDMA
+  # logo: /images/sections/skills/c++.png
+  summary: "熟悉RDMA协议、RDMA端侧架构设计以及verbs编程，并有丰富的工程项目经验。"
   categories: ["basic", "language"]
+
+- name: 硬件开发
+  summary: "熟悉Verilog语言、基于UVM的芯片验证方法。"
 
 # - name: Kubernetes
 #   logo: /images/sections/skills/kubernetes.png

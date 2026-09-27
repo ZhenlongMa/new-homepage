@@ -31,7 +31,7 @@ experiences:
     - 主导制订《高通量以太网互连协议》团体标准和撰写《高通量以太网（ETH+）Scale‑Up 场景互连协议白皮书》。
 
 - company:
-    name: 英伟达技术服务（北京）有限公司
+    name: 英伟达中国
     url: "https://www.example.com"
     location: 北京
     logo: /images/sections/experiences/nvidia_logo_new.png
@@ -46,6 +46,7 @@ experiences:
     # end: Dec 2020
     # give some points about what was your responsibilities at the company.
     responsibilities:
+    - 与计算、业务部门协作，进行UCX、NIXL的性能调优和针对AI负载的功能研发
     # - Design and develop XYZ tool for ABC task
     # - Design, develop and manage disaster recovery tool [Xtool](https://www.example.com) that backup Kubernetes volumes, databases, and cluster's resource definition.
     # - Lead backend team.

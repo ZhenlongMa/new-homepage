@@ -8,11 +8,13 @@ image: "images/author/zhenlong.jpg"
 contactInfo:
   email: "mazhenlong321 AT foxmail.com"
   # phone: "+0123456789"
-  github: ZhenlongMa
-  linkedin: zhenlong-ma-7b8343159
+  # github: ZhenlongMa
+  # linkedin: zhenlong-ma-7b8343159
   # researchgate: john-doe
 
 # some summary about what you do
 summary:
+  - 2025年博士毕业于中国科学院计算技术研究所
   - 多年从事高性能网络、计算机体系结构方向工作
-  - 中国科学院计算技术研究所博士
+  - “京兆”开源网卡项目主要开发者之一
+  - 熟悉高性能网络协议、NIC架构、通信库、硬件验证等方向
