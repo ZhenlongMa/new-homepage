@@ -78,6 +78,18 @@ enableEmoji = true
 
     [params.features.comment]
       enable = true
+      [params.features.comment.services]
+        [params.features.comment.services.giscus]
+          repo = 'ZhenlongMa/new-homepage'
+          repoID = 'R_kgDORsoi8w'
+          category = 'Announcements'
+          categoryID = 'DIC_kwDORsoi884DGgyy'
+          theme = 'preferred_color_scheme'
+          map = 'pathname'
+          reaction = 1
+          metadata = 0
+          inputPosition = 'bottom'
+          crossOrigin = 'anonymous'
 
     [params.features.analytics]
       enable = false
