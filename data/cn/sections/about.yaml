@@ -8,7 +8,7 @@ section:
   template: sections/about.html
 
 # your designation
-designation: 系统软件工程师
+designation: Senior System Software Engineer
 # your company information
 company:
   name: NVIDIA
@@ -19,7 +19,7 @@ company:
 # resume: "files/resume.pdf"
 
 # a summary about you
-summary: '我此前于中国科学院计算技术研究所从事高性能网络与 RDMA 系统研究，研究内容涵盖RNIC架构设计、流量调度与隔离、资源预取、多路径传输以及大规模集群通信优化等方向。相关成果发表于 HPCC、IEEE CAL 等国际学术会议和期刊，并参与高通量以太网互连协议（ETH+）标准及 Scale-Up 互连协议白皮书制定工作。如今在NVIDIA从事通信库研发和优化工作。'
+summary: '我此前于中国科学院计算技术研究所从事高性能网络与 RDMA 系统研究，研究内容涵盖RNIC架构设计、流量调度与隔离、资源预取、多路径传输以及大规模集群通信优化等方向。相关成果发表于 HPCC、IEEE CAL 等国际学术会议和期刊，并主导参与高通量以太网互连协议（ETH+）标准及 Scale-Up 互连协议白皮书制定。如今在NVIDIA从事通信库研发和优化工作。'
 
 # your social links
 # give as many as you want. use font-awesome for the icons.
