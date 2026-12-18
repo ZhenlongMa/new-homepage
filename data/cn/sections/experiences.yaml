@@ -13,7 +13,7 @@ experiences:
 
 - company:
     name: 中国科学院计算技术研究所
-    url: "https://www.ict.ac.cn/"
+    # url: "https://www.ict.ac.cn/"
     location: 北京
     logo: /images/sections/experiences/ict.png
     # Can optionally show a different logo for dark theme
@@ -32,7 +32,7 @@ experiences:
 
 - company:
     name: 英伟达中国
-    url: "https://www.example.com"
+    # url: "https://www.example.com"
     location: 北京
     logo: /images/sections/experiences/nvidia_logo_new.png
     # Can optionally show a different logo for dark theme
