@@ -9,6 +9,7 @@ menu:
     weight: 10
 tags: ["Basic", "Multi-lingual"]
 categories: ["Basic"]
+draft: true
 ---
 
 Greeting! This is an introduction post. This post tests the followings:
@@ -16,3 +17,31 @@ Greeting! This is an introduction post. This post tests the followings:
 - Hero image is in the same directory as the post.
 - This post should be at top of the sidebar.
 - Post author should be the same as specified in `author.yaml` file.
+
+This sample post tests the followings:
+
+- Category, sub-category nesting in the sidebar.
+- Hero image and other images are in `images` folder inside this post directory.
+- Different media rendering like image, X (formerly Twitter), YouTube video, Vimeo video etc.
+
+### Image Sample
+
+{{< img src="/posts/category/sub-category/rich-content/images/forest.jpg" align="center" title="Forest">}}
+
+{{< vs >}}
+
+### X (formerly Twitter) Sample
+
+{{< x user="SanDiegoZoo" id="1453110110599868418" >}}
+
+{{< vs >}}
+
+### YouTube Video Sample
+
+{{< youtube ZJthWmvUzzc >}}
+
+{{< vs >}}
+
+### Vimeo Video Sample
+
+{{< vimeo 48912912 >}}

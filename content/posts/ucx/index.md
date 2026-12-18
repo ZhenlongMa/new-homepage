@@ -9,7 +9,7 @@ menu:
     weight: 10
 hero: boat.jpg
 mermaid: true
-draft: false
+draft: true
 ---
 
 hello

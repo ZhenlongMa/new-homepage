@@ -2,7 +2,8 @@
 title: Top Category Sample
 menu:
   sidebar:
-    name: Category
+    name: Test
     identifier: category
     weight: 20
+# draft: true
 ---
