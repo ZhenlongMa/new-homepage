@@ -4,9 +4,9 @@ date: 2026-12-08T08:06:25+06:00
 description: Shortcodes sample
 menu:
   sidebar:
-    name: UCX学习笔记
+    # name: 对AI已经疲惫了
     # identifier: ucx
-    weight: 10
+    # weight: 10
 hero: boat.jpg
 mermaid: true
 draft: true
@@ -22,7 +22,9 @@ draft: true
 
 目前我了解的情况来看，没有。
 
+这种AI焦虑来源于不确定、失控，不仅仅是其更新速度有多快。接下来AI会不会组织起来？不知道。AI会不会表现出美学方面的创造力？不知道。AI会不会尝试回答终极关怀的问题？不知道。
 
+最后，不管怎样说，我始终是坚信总有一些方向，或大或小，是AI始终不及人类的。这个信念来源于一个很简单的逻辑：两个组成架构天差地别的事物总是能表现出此高彼短的。现在还没有明确是哪个方面，但最终总是会显现出来的。
 
 以上为草稿
 
