@@ -3,7 +3,7 @@ name: "Zhenlong Ma"
 nickname: "Zhenlong"
 # greeting message before your name. it will default to "Hi! I am" if not provided
 greeting: "Hi, I am"
-image: "images/author/zhenlong.jpg"
+image: "images/site/hatman.jpg"
 # give your some contact information. they will be used in the footer
 contactInfo:
   email: "mazhenlong321 AT foxmail.com"
