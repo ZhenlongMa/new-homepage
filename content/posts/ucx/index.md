@@ -1,17 +1,29 @@
 ---
-title: "UCX学习笔记"
-date: 2026-06-08T08:06:25+06:00
+title: "对AI已经疲惫了"
+date: 2026-12-08T08:06:25+06:00
 description: Shortcodes sample
 menu:
   sidebar:
     name: UCX学习笔记
-    identifier: ucx
+    # identifier: ucx
     weight: 10
 hero: boat.jpg
 mermaid: true
-draft: true
+draft: false
 ---
 
-hello
+一边是海量的AI使用方法分享，另一边是极度的焦虑。哪怕去咖啡厅，但凡是有人开着电脑，十有八九另一头是个AI agent。
 
-See also: [Rich Content](/posts/category/sub-category/rich-content/)
+历史上有不少次出现这种把生产率提高几十几百倍的工具。这次特殊的地方的背后有一个质变。
+
+以前的种种技术革命是可解释的，其原理在人的理解能力之内，所以这些技术的能力上限有一个确定的期望。但这次的AI不一样。
+
+曾经流行的观点是大模型仅仅做统计和预测，不能算是真正的智能。但现在的情况来看，大模型在越来越多的方面反而把人甩在了后面。这背后有一个很核心的问题：为什么超大的数据量和超大的模型能让AI达到这么好的效果？相信这是对AI原理但凡感兴趣一点都会好奇的问题。目前这一问题有答案了吗？
+
+目前我了解的情况来看，没有。
+
+
+
+以上为草稿
+
+---
