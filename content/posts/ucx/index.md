@@ -9,7 +9,7 @@ menu:
     weight: 10
 hero: boat.jpg
 mermaid: true
-draft: false
+draft: true
 ---
 
 一边是海量的AI使用方法分享，另一边是极度的焦虑。哪怕去咖啡厅，但凡是有人开着电脑，十有八九另一头是个AI agent。
